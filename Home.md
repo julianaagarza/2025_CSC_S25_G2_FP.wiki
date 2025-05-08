@@ -145,8 +145,9 @@ This project demonstrates the design, implementation, and testing of a multi-fac
 * Steps taken during environment setup: `Documentation/Setup/Setup-Steps.md`  
 * Issues encountered during setup: `Documentation/Setup/Setup-Troubleshooting.md`  
 * Analysis of logging: `Documentation/Logging/Logging-Analysis-Report.md`  
-* Recommendations for long-term logging: `Documentation/Logging/Long-Term-Reccomendations.md`  
-* Images captured during project: `Documentation/Screenshots/`  
+* Recommendations for long-term logging: `Documentation/Logging/Long-Term-Reccomendations.md`
+* Results of various testing methods: `Documentation/Testing/Testing-Results.md`    
+* Images captured during project: `Documentation/Screenshots/`
 * Python Code: `SourceCode.py`
 
 ---
