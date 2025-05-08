@@ -22,6 +22,8 @@ This project demonstrates the design, implementation, and testing of a multi-fac
 - [Results](#results)
 - [Contributions](#contributions)
 - [Documentation](#documentation)
+- [Research References](#research-references)
+- [License](#license)
 
 ---
 
@@ -131,20 +133,36 @@ This project demonstrates the design, implementation, and testing of a multi-fac
 ---
 
 ## Documentation
-1. Compliance requirements research: `Documentation/Research/MFA-Compliance-Research.md`  
-2. Comparison of MFA methods: `Documentation/Research/MFA-Methods-Research.md`  
-3. Security risks associated with MFA: `Documentation/Research/MFA-Security-Risks.md`  
-4. Comparison of MFA app-solutions: `Documentation/Research/MFA-Solutions-Research.md`  
-5. Defined authentication rules: `Documentation/Setup/Authentication Rules.md`  
-6. Selection of environment: `Documentation/Setup/Project-Environment-Selection.md`  
-7. Steps taken during environment setup: `Documentation/Setup/Setup-Steps.md`  
-8. Issues encountered during setup: `Documentation/Setup/Setup-Troubleshooting.md`  
-9. Analysis of logging: `Documentation/Logging/Logging-Analysis-Report.md`  
-10. Recommendations for long-term logging: `Documentation/Logging/Long-Term-Reccomendations.md`  
-11. Images captured during project: `Documentation/Screenshots/`  
-12. Python Code: `SourceCode.py`
+* Compliance requirements research: `Documentation/Research/MFA-Compliance-Research.md`  
+* Comparison of MFA methods: `Documentation/Research/MFA-Methods-Research.md`  
+* Security risks associated with MFA: `Documentation/Research/MFA-Security-Risks.md`  
+* Comparison of MFA app-solutions: `Documentation/Research/MFA-Solutions-Research.md`  
+* Defined authentication rules: `Documentation/Setup/Authentication Rules.md`  
+* Selection of environment: `Documentation/Setup/Project-Environment-Selection.md`  
+* Steps taken during environment setup: `Documentation/Setup/Setup-Steps.md`  
+* Issues encountered during setup: `Documentation/Setup/Setup-Troubleshooting.md`  
+* Analysis of logging: `Documentation/Logging/Logging-Analysis-Report.md`  
+* Recommendations for long-term logging: `Documentation/Logging/Long-Term-Reccomendations.md`  
+* Images captured during project: `Documentation/Screenshots/`  
+* Python Code: `SourceCode.py`
 
 ---
+## Research References
+
+* Whitson, G. (n.d.). *Google Authenticator review*. PCMag. [https://www.pcmag.com/reviews/google-authenticator](https://www.pcmag.com/reviews/google-authenticator)
+
+* PasswordManager.com. (n.d.). *Duo Mobile review*. [https://www.passwordmanager.com/duo-mobile-review/](https://www.passwordmanager.com/duo-mobile-review/)
+
+* Jackson, S. (2023, July 31). *Duo vs. Microsoft Authenticator: Which is best for you?* TechRepublic. [https://www.techrepublic.com/article/duo-vs-microsoft-authenticator/](https://www.techrepublic.com/article/duo-vs-microsoft-authenticator/)
+
+* Frontegg. (2023, February 15). *The different types of multi-factor authentication (MFA)*. [https://frontegg.com/blog/multi-factor-authentication-types](https://frontegg.com/blog/multi-factor-authentication-types)
+
+* Keeper Security. (2023, June 27). *Types of multi-factor authentication (MFA)*. [https://www.keepersecurity.com/blog/2023/06/27/types-of-multi-factor-authentication-mfa/](https://www.keepersecurity.com/blog/2023/06/27/types-of-multi-factor-authentication-mfa/)
+
+* Authsignal. (2023, April 5). *How to meet compliance requirements for multi-factor authentication (MFA) controls*. [https://www.authsignal.com/blog/articles/how-to-meet-compliance-requirements-for-multi-factor-authentication-mfa-controls](https://www.authsignal.com/blog/articles/how-to-meet-compliance-requirements-for-multi-factor-authentication-mfa-controls)
+
+* Bitsight. (2023, May 4). *7 cybersecurity frameworks to reduce cyber risk*. [https://www.bitsight.com/blog/7-cybersecurity-frameworks-to-reduce-cyber-risk](https://www.bitsight.com/blog/7-cybersecurity-frameworks-to-reduce-cyber-risk)
+
 
 ## License
 This project is for academic demonstration purposes only and is not intended for use in production environments.
