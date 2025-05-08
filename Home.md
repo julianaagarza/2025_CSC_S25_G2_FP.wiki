@@ -153,19 +153,20 @@ This project demonstrates the design, implementation, and testing of a multi-fac
 ---
 ## Research References
 
-* Whitson, G. (n.d.). *Google Authenticator review*. PCMag. [https://www.pcmag.com/reviews/google-authenticator](https://www.pcmag.com/reviews/google-authenticator)
+- Authsignal. (2023, April 5). *How to meet compliance requirements for multi-factor authentication (MFA) controls*. [https://www.authsignal.com/blog/articles/how-to-meet-compliance-requirements-for-multi-factor-authentication-mfa-controls](https://www.authsignal.com/blog/articles/how-to-meet-compliance-requirements-for-multi-factor-authentication-mfa-controls)
 
-* PasswordManager.com. (n.d.). *Duo Mobile review*. [https://www.passwordmanager.com/duo-mobile-review/](https://www.passwordmanager.com/duo-mobile-review/)
+- Bitsight. (2023, May 4). *7 cybersecurity frameworks to reduce cyber risk*. [https://www.bitsight.com/blog/7-cybersecurity-frameworks-to-reduce-cyber-risk](https://www.bitsight.com/blog/7-cybersecurity-frameworks-to-reduce-cyber-risk)
 
-* Jackson, S. (2023, July 31). *Duo vs. Microsoft Authenticator: Which is best for you?* TechRepublic. [https://www.techrepublic.com/article/duo-vs-microsoft-authenticator/](https://www.techrepublic.com/article/duo-vs-microsoft-authenticator/)
+- Frontegg. (2023, February 15). *The different types of multi-factor authentication (MFA)*. [https://frontegg.com/blog/multi-factor-authentication-types](https://frontegg.com/blog/multi-factor-authentication-types)
 
-* Frontegg. (2023, February 15). *The different types of multi-factor authentication (MFA)*. [https://frontegg.com/blog/multi-factor-authentication-types](https://frontegg.com/blog/multi-factor-authentication-types)
+- Jackson, S. (2023, July 31). *Duo vs. Microsoft Authenticator: Which is best for you?* TechRepublic. [https://www.techrepublic.com/article/duo-vs-microsoft-authenticator/](https://www.techrepublic.com/article/duo-vs-microsoft-authenticator/)
 
-* Keeper Security. (2023, June 27). *Types of multi-factor authentication (MFA)*. [https://www.keepersecurity.com/blog/2023/06/27/types-of-multi-factor-authentication-mfa/](https://www.keepersecurity.com/blog/2023/06/27/types-of-multi-factor-authentication-mfa/)
+- Keeper Security. (2023, June 27). *Types of multi-factor authentication (MFA)*. [https://www.keepersecurity.com/blog/2023/06/27/types-of-multi-factor-authentication-mfa/](https://www.keepersecurity.com/blog/2023/06/27/types-of-multi-factor-authentication-mfa/)
 
-* Authsignal. (2023, April 5). *How to meet compliance requirements for multi-factor authentication (MFA) controls*. [https://www.authsignal.com/blog/articles/how-to-meet-compliance-requirements-for-multi-factor-authentication-mfa-controls](https://www.authsignal.com/blog/articles/how-to-meet-compliance-requirements-for-multi-factor-authentication-mfa-controls)
+- PasswordManager.com. (n.d.). *Duo Mobile review*. [https://www.passwordmanager.com/duo-mobile-review/](https://www.passwordmanager.com/duo-mobile-review/)
 
-* Bitsight. (2023, May 4). *7 cybersecurity frameworks to reduce cyber risk*. [https://www.bitsight.com/blog/7-cybersecurity-frameworks-to-reduce-cyber-risk](https://www.bitsight.com/blog/7-cybersecurity-frameworks-to-reduce-cyber-risk)
+- Whitson, G. (n.d.). *Google Authenticator review*. PCMag. [https://www.pcmag.com/reviews/google-authenticator](https://www.pcmag.com/reviews/google-authenticator)
+
 
 
 ## License
