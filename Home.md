@@ -130,6 +130,9 @@ This project demonstrates the design, implementation, and testing of a multi-fac
 - **Jaime Knott**: Logging, monitoring, and user documentation  
 - **All Members**: Final review, project presentation, and submission
 
+
+**Insight Chart created within project board to visualize task contributions**
+
 ---
 
 ## Documentation
