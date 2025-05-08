@@ -7,6 +7,7 @@ This project demonstrates the design, implementation, and testing of a multi-fac
 
 ## Table of Contents
 - [Project Objectives](#project-objectives)
+- [Timeline](#timeline)
 - [System Requirements](#system-requirements)
 - [Environment Setup](#environment-setup)
 - [MFA Implementation](#mfa-implementation)
@@ -36,7 +37,11 @@ This project demonstrates the design, implementation, and testing of a multi-fac
 - Log and monitor authentication attempts and evaluate overall system effectiveness.
 
 ---
+## Timeline
+<img src="https://github.com/julianaagarza/2025_CSC_S25_G2_FP/blob/main/Documentation/GanttChart.png?raw=true" alt="Gantt Chart" width="500px">
 
+
+---
 ## System Requirements
 - **Hardware:** Raspberry Pi (with Raspbian OS), USB 720p Logi Webcam  
 - **Camera Command:** `fswebcam -r 1280x720 cam.jpg`  
